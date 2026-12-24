@@ -1,0 +1,15 @@
+codezzz: Hello! I'm codezzz. Type 'help' for options or 'bye' to exit.
+You: hello
+codezzz: Hello! Nice to see you.
+You: im aswin
+codezzz: Nice to meet you, Aswin!
+You: urs name
+codezzz: I'm codezzz, a rule-based chatbot built at DecodeLabs.
+You: time
+codezzz: It's 10:16 PM right now.
+You: date
+codezzz: Today is Friday, 04 December 2026.
+You: tell me joke
+codezzz: A SQL query walks into a bar, sees two tables and asks: 'Can I join you?'
+You: bye
+codezzz: Goodbye, Aswin! Have a great day.
